@@ -5,25 +5,25 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&family=Unbounded:wght@600;800&display=swap" rel="stylesheet">
 <style>
-:root{--tx:#1f1838;--mu:#3d3560;--ln:rgba(255,255,255,.45);--ac:#4a2fc4;--fx:#d94d00;--mt:#7a3f00;--mtb:#ffe3b3;--bn:#9c1426;--bnb:#ffd6da;--tint:rgba(255,255,255,.4);--pill:rgba(255,255,255,.45);--tint2:rgba(255,255,255,.5);--ts:rgba(255,255,255,.55);--navtint:rgba(255,255,255,.34);--hd:'Unbounded','Manrope',system-ui,sans-serif;--bd:'Manrope',system-ui,-apple-system,'Segoe UI',sans-serif;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
-@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--tx:#ece8fb;--mu:#bdb7dc;--ln:rgba(255,255,255,.14);--ac:#b9adff;--fx:#ff8a4c;--mt:#ffc772;--mtb:#4a3210;--bn:#ff9aa5;--bnb:#4d1a24;--tint:rgba(20,14,44,.42);--navtint:rgba(20,14,44,.4);--pill:rgba(255,255,255,.14);--tint2:rgba(20,14,44,.5);--ts:rgba(10,6,30,.6);color-scheme:dark}}
-:root[data-theme="dark"]{--tx:#ece8fb;--mu:#bdb7dc;--ln:rgba(255,255,255,.14);--ac:#b9adff;--fx:#ff8a4c;--mt:#ffc772;--mtb:#4a3210;--bn:#ff9aa5;--bnb:#4d1a24;--tint:rgba(20,14,44,.42);--navtint:rgba(20,14,44,.4);--pill:rgba(255,255,255,.14);--tint2:rgba(20,14,44,.5);--ts:rgba(10,6,30,.6);color-scheme:dark}
+:root{--tx:#1f1838;--mu:#4f4872;--ln:rgba(255,255,255,.45);--ac:#4a2fc4;--fx:#d94d00;--mt:#7a3f00;--mtb:#ffe3b3;--bn:#9c1426;--bnb:#ffd6da;--tint:rgba(255,255,255,.64);--pill:rgba(255,255,255,.7);--navtint:rgba(255,255,255,.74);--hd:'Unbounded','Manrope',system-ui,sans-serif;--bd:'Manrope',system-ui,-apple-system,'Segoe UI',sans-serif;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--tx:#ece8fb;--mu:#bdb7dc;--ln:rgba(255,255,255,.14);--ac:#b9adff;--fx:#ff8a4c;--mt:#ffc772;--mtb:#4a3210;--bn:#ff9aa5;--bnb:#4d1a24;--tint:rgba(24,18,48,.58);--navtint:rgba(24,18,48,.72);--pill:rgba(255,255,255,.14);color-scheme:dark}}
+:root[data-theme="dark"]{--tx:#ece8fb;--mu:#bdb7dc;--ln:rgba(255,255,255,.14);--ac:#b9adff;--fx:#ff8a4c;--mt:#ffc772;--mtb:#4a3210;--bn:#ff9aa5;--bnb:#4d1a24;--tint:rgba(24,18,48,.58);--navtint:rgba(24,18,48,.72);--pill:rgba(255,255,255,.14);color-scheme:dark}
 html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 84px);scroll-behavior:smooth;height:100%}
 *{box-sizing:border-box}
-body{position:relative;display:flow-root;text-shadow:0 0 12px var(--ts);margin:0;min-height:100%;background:#4a3aa8;color:var(--tx);font:400 1rem/1.7 var(--bd)}
-#wallpaper{position:absolute;inset:0;width:100%;height:100%;object-fit:fill;z-index:-1;pointer-events:none;user-select:none}
+body{margin:0;min-height:100%;background:#4a3aa8;color:var(--tx);font:400 1rem/1.7 var(--bd)}
+#wallpaper{position:fixed;inset:0;width:100%;height:100%;object-fit:cover;z-index:-1;pointer-events:none;user-select:none}
 :root[data-theme="dark"] #wallpaper{filter:brightness(.5) saturate(1.1)}
 @media(prefers-color-scheme:dark){:root:not([data-theme="light"]) #wallpaper{filter:brightness(.5) saturate(1.1)}}
-.gl{--glass-tint:var(--tint);--glass-blur:1.5;--glass-bezel:36;--glass-depth:46;--glass-gap:14;--glass-profile:lip;--glass-rainbow:2.2;--glass-saturate:1.7;--glass-bright:1.05;--glass-shine:.7;--glass-glow:.25;--glass-side:.5;--glass-light:315;border-radius:32px}
+.gl{--glass-tint:var(--tint);--glass-blur:5;--glass-bezel:22;--glass-depth:26;--glass-shine:.35;border-radius:28px}
 header{position:relative;max-width:860px;margin:max(16px,env(safe-area-inset-top,0px)) auto 0;padding:44px 28px 24px;width:calc(100% - 32px)}
-#tg{position:absolute;top:14px;right:14px;width:44px;height:44px;border:0;padding:0;background:transparent;color:var(--tx);border-radius:99px;font-size:1.15rem;cursor:pointer;--glass-tint:var(--navtint);--glass-depth:50;--glass-bezel:20;--glass-rainbow:2.5;--glass-blur:1}
+#tg{position:absolute;top:14px;right:14px;width:44px;height:44px;border:0;padding:0;background:transparent;color:var(--tx);border-radius:99px;font-size:1.15rem;cursor:pointer;--glass-tint:var(--navtint)}
 #tg:focus-visible,a:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
 h1{font:800 clamp(1.6rem,6.2vw,2.8rem)/1.1 var(--hd);margin:0 0 14px;letter-spacing:-.02em;padding-right:44px}
 h1 span{color:var(--fx)}
 .lead{max-width:62ch;color:var(--mu);margin:0 0 20px}
 .legend{display:flex;flex-wrap:wrap;gap:8px 16px;padding-top:16px;border-top:1px solid var(--ln);font-size:.9rem}
 .legend div{display:flex;gap:8px;align-items:center}
-nav.bar{--glass-tint:var(--navtint);--glass-blur:3;--glass-bezel:26;--glass-depth:40;--glass-rainbow:1.8;--glass-saturate:1.6;--glass-shine:.7;border-radius:99px;padding:6px}
+nav.bar{--glass-tint:var(--navtint);--glass-blur:14;border-radius:99px;padding:6px}
 nav{position:sticky;top:calc(env(safe-area-inset-top,0px) + 10px);z-index:20;max-width:860px;margin:14px auto 0;width:calc(100% - 32px)}
 #nav{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}
 #nav::-webkit-scrollbar{display:none}
@@ -47,22 +47,20 @@ li b{flex:none;min-width:2.5em;color:var(--mu);font-size:.85rem;padding-top:.2em
 .adm li:before{content:"•";color:var(--fx);font-weight:800}
 .end{margin:14px 0 0;font:600 1.05rem/1.6 var(--hd);text-align:center;padding:24px 20px;color:var(--ac)}
 @media(max-width:560px){section{grid-template-columns:1fr;padding:20px}.n{font-size:1.6rem;margin-bottom:4px}header{padding:40px 20px 20px}.adm,.intro{padding:18px 20px}}
-html:not(.lg) .gl,html:not(.lgn) nav.bar{background:var(--tint2);-webkit-backdrop-filter:blur(18px) saturate(1.7);backdrop-filter:blur(18px) saturate(1.7);border:1px solid rgba(255,255,255,.4);box-shadow:inset 0 1px 0 rgba(255,255,255,.55),0 10px 30px rgba(20,10,60,.15)}
-html:not(.lg) #tg{background:var(--tint2);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.4)}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-</style></head><body >
-<img id="wallpaper" src="wallpaper.webp" alt="" width="360" height="4096" fetchpriority="high">
-<header class="gl" data-lg="panel"><button id="tg" data-lg="button" aria-label="Сменить тему">🌓</button>
+</style></head><body data-glass-source="#wallpaper">
+<img id="wallpaper" src="wallpaper.webp" alt="" width="1400" height="1800" fetchpriority="high">
+<header class="gl" data-glass="panel"><button id="tg" data-glass="button" aria-label="Сменить тему">🌓</button>
 <h1>Правила сообщества <span>«Фурристан»</span> 🐾</h1>
 <p class="lead">Группа для общения участников фурри-фандома. Мы поддерживаем комфортную, дружелюбную и безопасную атмосферу.</p>
 <div class="legend"><div><span class="pill m">Мут</span> временный запрет писать</div><div><span class="pill b">Бан</span> блокировка в группе</div><div>⛔ тяжёлое нарушение: наказание сразу, без предупреждения</div></div></header>
-<nav aria-label="Разделы правил" class="bar" data-lg="panel"><div id="nav"></div></nav>
+<nav aria-label="Разделы правил" class="bar" data-glass="panel"><div id="nav"></div></nav>
 <main>
-<div class="intro gl" data-lg="panel"><p>Вступая в группу или взаимодействуя с ней любым другим способом, вы подтверждаете согласие с этими правилами.</p>
+<div class="intro gl" data-glass="panel"><p>Вступая в группу или взаимодействуя с ней любым другим способом, вы подтверждаете согласие с этими правилами.</p>
 <p>Для новых участников и вернувшихся действует ограничение на отправку сообщений сроком до 1 часа. Это защита от спама.</p>
 <p>Администрация учитывает обстоятельства, тяжесть, повторность и намеренность нарушения. За тяжёлые нарушения (⛔) наказание выдаётся сразу.</p></div>
 <div id="list"></div>
-<div class="adm gl" data-lg="panel"><h2>Полномочия администрации</h2><ul>
+<div class="adm gl" data-glass="panel"><h2>Полномочия администрации</h2><ul>
 <li>Выдавать предупреждения, муты и блокировки согласно правилам.</li>
 <li>Временно ограничивать участников для предотвращения конфликтов.</li>
 <li>Запрашивать пояснения по подозрительной активности.</li>
@@ -70,7 +68,7 @@ html:not(.lg) #tg{background:var(--tint2);-webkit-backdrop-filter:blur(14px);bac
 <li>Прекращать обсуждения, переросшие в конфликт.</li>
 <li>Ограничивать доступ при угрозе безопасности или атмосфере сообщества.</li>
 <li>Принимать меры в ситуациях, прямо не описанных в правилах, если это нужно для защиты участников.</li></ul></div>
-<p class="end gl" data-lg="panel">Главная цель правил: не ограничивать общение без необходимости, а поддерживать комфортное и безопасное пространство для всех участников «Фурристана».</p>
+<p class="end gl" data-glass="panel">Главная цель правил: не ограничивать общение без необходимости, а поддерживать комфортное и безопасное пространство для всех участников «Фурристана».</p>
 </main>
 <script>
 const S=[
@@ -94,7 +92,7 @@ const S=[
 ];
 const $=s=>document.querySelector(s);
 $("#nav").innerHTML=S.map(s=>`<a href="#s${s[0]}">${s[0]}. ${s[1]}</a>`).join("");
-$("#list").innerHTML=S.map(([n,t,it,pu])=>`<section class="gl" data-lg="panel" id="s${n}"><div class="n">${n}</div><div><h2>${t}</h2><ul>${it.map((x,i)=>`<li><b>${n}.${i+1}</b><span>${x}</span></li>`).join("")}</ul>${pu.map(p=>`<div class="pun"><span class="pill ${p[0]}">${p[1]}</span><span>${p[2]||""}</span></div>`).join("")}</div></section>`).join("");
+$("#list").innerHTML=S.map(([n,t,it,pu])=>`<section class="gl" data-glass="panel" id="s${n}"><div class="n">${n}</div><div><h2>${t}</h2><ul>${it.map((x,i)=>`<li><b>${n}.${i+1}</b><span>${x}</span></li>`).join("")}</ul>${pu.map(p=>`<div class="pun"><span class="pill ${p[0]}">${p[1]}</span><span>${p[2]||""}</span></div>`).join("")}</div></section>`).join("");
 const nav=$("#nav"),links=[...nav.querySelectorAll("a")];
 const setCur=id=>{links.forEach(a=>{const on=a.getAttribute("href")==="#"+id;if(on)a.setAttribute("aria-current","true");else a.removeAttribute("aria-current")});const a=nav.querySelector('[aria-current="true"]');if(a)nav.scrollTo({left:a.offsetLeft-(nav.clientWidth-a.offsetWidth)/2,behavior:"smooth"})};
 const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting)setCur(e.target.id)})},{rootMargin:"-25% 0px -65% 0px"});
@@ -102,11 +100,5 @@ document.querySelectorAll("section[id]").forEach(s=>io.observe(s));
 setCur("s1");
 $("#tg").onclick=()=>{const r=document.documentElement;const d=r.dataset.theme==="dark"||(r.dataset.theme!=="light"&&matchMedia("(prefers-color-scheme: dark)").matches);r.dataset.theme=d?"light":"dark"};
 </script>
-<script>
-(function(){var gl2;try{gl2=!!document.createElement("canvas").getContext("webgl2")}catch(e){}
-if(!gl2)return;var c=navigator.userAgentData&&navigator.userAgentData.brands.some(function(b){return/Chromium/.test(b.brand)});
-var h=document.documentElement;h.classList.add("lg");if(c)h.classList.add("lgn");document.body.dataset.glassSource="#wallpaper";
-document.querySelectorAll("[data-lg]").forEach(function(e){if(e.matches("nav.bar")&&!c)return;e.dataset.glass=e.dataset.lg});
-var x=document.createElement("script");x.src="liquid-glass.min.js";document.body.append(x)})();
-</script>
+<script src="liquid-glass.min.js"></script>
 </body></html>
